@@ -1,0 +1,31 @@
+# Ignore Git and venv
+.git
+.venv
+.env
+
+# Ignore Project Data Directories (Huge files)
+Station_raw/
+Station_metadata/
+Station_metadata_final/
+Preprocessed_data/
+notes/
+
+# Ignore Large CSV/Text files at root
+*.csv
+*.txt
+*.xlsx
+*.zip
+
+# Keep specific files if needed, but mostly exclude data
+traffic_data.csv
+Final_Deduplicated_Station_Metadata.csv
+temp_meta.csv
+temp_meta_2.csv
+temp_meta_3.csv
+
+# Ignore compiled python files
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache

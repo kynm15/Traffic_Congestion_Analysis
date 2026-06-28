@@ -1,0 +1,22 @@
+# Data Directories
+Station_raw/
+Station_metadata/
+Station_metadata_final/
+Preprocessed_data/
+preprocessed_data/
+station_raw/
+notes/
+
+# Environment and Logs
+.venv/
+.env*
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+
+# Large Data Files
+*.csv
+.*csv
